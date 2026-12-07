@@ -1,3 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vs/
+.idea/
+.vscode/
 
+# 数据与产物不入库（见 README 的“数据”一节）
+data/
+output/
 *.csv
 *.zip
+*.graphml
